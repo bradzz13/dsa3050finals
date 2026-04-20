@@ -1,5 +1,8 @@
 # Airbnb NYC Analytics – Advanced Power BI Project
 
+<img width="1800" height="379" alt="image" src="https://github.com/user-attachments/assets/7c56cd8d-4859-4585-87f2-78a518419186" />
+
+
 #### Name: Brad Ochola 
 #### Course Code: DSA 3050A 
 #### Course Title: Business visualisation
